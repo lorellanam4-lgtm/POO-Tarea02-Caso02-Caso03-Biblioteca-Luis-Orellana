@@ -1,0 +1,37 @@
+@startuml Diagrama_Clases_Pila_Cola
+
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+
+class Pila {
+    - _elementos : list
+    --
+    + push(elemento: Object) : None
+    + pop() : Object
+    + top() : Object
+    + isEmpty() : bool
+    + size() : int
+    + reverse() : Pila
+    + pushAll(otraPila: Pila) : None
+    + contiene(elemento: Object) : bool
+    + copiar() : Pila
+}
+
+class Cola {
+    - _elementos : list
+    --
+    + push(elemento: Object) : None
+    + pop() : Object
+    + top() : Object
+    + isEmpty() : bool
+    + size() : int
+    + reverse() : Cola
+    + pushAll(otraCola: Cola) : None
+    + contiene(elemento: Object) : bool
+    + copiar() : Cola
+}
+
+Pila ..> Pila : usa
+Cola ..> Cola : usa
+
+@enduml
